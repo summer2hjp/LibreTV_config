@@ -4,7 +4,7 @@
   "sources": [
     {
       "name": "madou",
-      "url": "https://91md.me/api.php/provide/vo",
+      "url": "https://91md.me/api.php/provide/vod",
       "detail": "https://91md.me",
       "isAdult": true
     },
@@ -16,7 +16,7 @@
     },
     {
       "name": "yutu",
-      "url": "https://apiyutu.com/api.php/provide/vo",
+      "url": "https://apiyutu.com/api.php/provide/vod",
       "detail": "https://apiyutu.com",
       "isAdult": true
     },
@@ -28,7 +28,7 @@
     },
     {
       "name": "laosb",
-      "url": "https://apilsbzy1.com/api.php/provide/vo",
+      "url": "https://apilsbzy1.com/api.php/provide/vod",
       "detail": "https://apilsbzy1.com",
       "isAdult": true
     },
@@ -64,7 +64,7 @@
     },
     {
       "name": "doudou",
-      "url": "https://api.douapi.cc/api.php/provide/vo",
+      "url": "https://api.douapi.cc/api.php/provide/vod",
       "detail": "https://api.douapi.cc",
       "isAdult": true
     },
